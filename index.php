@@ -18,6 +18,7 @@ $glossaries['ast']   = go_download_glotdict('ast',   "https://translate.wordpres
 $glossaries['bel']   = go_download_glotdict('bel',   "https://translate.wordpress.org/locale/bel/default/glossary");
 $glossaries['bn_BD'] = go_download_glotdict('bn_BD', "https://translate.wordpress.org/locale/bn/default/glossary");
 $glossaries['bg_BG'] = go_download_glotdict('bg_BG', "https://translate.wordpress.org/locale/bg/default/glossary");
+$glossaries['ca_valencia'] = go_download_glotdict('ca_valencia', "https://translate.wordpress.org/locale/ca-val/default/glossary");
 $glossaries['cy']    = go_download_glotdict('cy',    "https://translate.wordpress.org/locale/cy/default/glossary");
 $glossaries['da_DK'] = go_download_glotdict('da_DK', "https://translate.wordpress.org/locale/da/default/glossary");
 $glossaries['de_DE'] = go_download_glotdict('de_DE', "https://translate.wordpress.org/locale/de/default/glossary");
